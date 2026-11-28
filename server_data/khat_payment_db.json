@@ -1,0 +1,298 @@
+{
+  "orders": {},
+  "paidItems": {
+    "card_test_free_1791893356323": {
+      "itemId": "card_test_free_1791893356323",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T12:09:16.492Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxODkzMzU2MzIzIiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTg5MzM1NjQ5Mn0.mSbpX6_GqoOHmEN8smE-luGltLeeSjEePgUjwJjWVWU"
+    },
+    "card_test_free_1791893383071": {
+      "itemId": "card_test_free_1791893383071",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T12:09:43.250Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxODkzMzgzMDcxIiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTg5MzM4MzI1MH0.PvHd7w9Q7K1RHKu229Mc-kxjnLE5dh7OztUTdZ_Sgvk"
+    },
+    "card_test_free_1791894203351": {
+      "itemId": "card_test_free_1791894203351",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T12:23:23.557Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxODk0MjAzMzUxIiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTg5NDIwMzU1Nn0.rF-urIlGhgTP5r8JdF9Q5G-6MIisNl6gn9VPF9cJOV0"
+    },
+    "card_test_free_1791895567976": {
+      "itemId": "card_test_free_1791895567976",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T12:46:08.326Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxODk1NTY3OTc2IiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTg5NTU2ODMyNX0.1SPqnlMSS7qys5JALkVrchVIz36gmyK8heXVTWOT7bM"
+    },
+    "card_test_free_1791907693402": {
+      "itemId": "card_test_free_1791907693402",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T16:08:13.512Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxOTA3NjkzNDAyIiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTkwNzY5MzUxMn0.UefDCDoj6bOmboeoqD_OCZUSDuT_xt3Nqxebw-0yn2w"
+    },
+    "card_test_free_1791907825546": {
+      "itemId": "card_test_free_1791907825546",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T16:10:25.613Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxOTA3ODI1NTQ2IiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTkwNzgyNTYxM30.p6AuNBm1sOU4LumRcwjj_anfPz4AUgO48LDrRNVKf18"
+    },
+    "card_test_free_1791907926550": {
+      "itemId": "card_test_free_1791907926550",
+      "itemType": "letter",
+      "amount": 15,
+      "method": "manual_upi_verified",
+      "utr": "428190123456",
+      "verifiedAt": "2026-10-13T16:12:06.621Z",
+      "verifiedBy": "admin",
+      "notes": "",
+      "token": "eyJpdGVtSWQiOiJjYXJkX3Rlc3RfZnJlZV8xNzkxOTA3OTI2NTUwIiwiYW1vdW50IjoxNSwiaXRlbVR5cGUiOiJsZXR0ZXIiLCJpc3N1ZWRBdCI6MTc5MTkwNzkyNjYyMX0._STFie510p6rpPSSJi1AYTHwQHm6A_jyAc5dQzKsRr0"
+    }
+  },
+  "pendingUtr": {
+    "card_test_free_1791893356323": {
+      "itemId": "card_test_free_1791893356323",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T12:09:16.456Z"
+    },
+    "card_test_free_1791893383071": {
+      "itemId": "card_test_free_1791893383071",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T12:09:43.225Z"
+    },
+    "card_test_free_1791894203351": {
+      "itemId": "card_test_free_1791894203351",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T12:23:23.535Z"
+    },
+    "card_test_free_1791895567976": {
+      "itemId": "card_test_free_1791895567976",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T12:46:08.275Z"
+    },
+    "card_test_free_1791907693402": {
+      "itemId": "card_test_free_1791907693402",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T16:08:13.490Z"
+    },
+    "card_test_free_1791907825546": {
+      "itemId": "card_test_free_1791907825546",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T16:10:25.599Z"
+    },
+    "card_test_free_1791907926550": {
+      "itemId": "card_test_free_1791907926550",
+      "itemType": "letter",
+      "amount": 15,
+      "utr": "428190123456",
+      "status": "approved",
+      "submittedAt": "2026-10-13T16:12:06.605Z"
+    }
+  },
+  "shares": {
+    "khat_07kXPW1koslyeJwy": {
+      "shareId": "khat_07kXPW1koslyeJwy",
+      "itemId": "card_test_free_1791893356323",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791893356323",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T12:09:16.500Z"
+      },
+      "createdAt": "2026-10-13T12:09:16.500Z",
+      "isPaid": true
+    },
+    "khat_sCsB2LuwRh_65vo9": {
+      "shareId": "khat_sCsB2LuwRh_65vo9",
+      "itemId": "card_test_free_1791893383071",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791893383071",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T12:09:43.258Z"
+      },
+      "createdAt": "2026-10-13T12:09:43.258Z",
+      "isPaid": true
+    },
+    "khat_ZVtID_6FzekYOy4w": {
+      "shareId": "khat_ZVtID_6FzekYOy4w",
+      "itemId": "card_test_free_1791894203351",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791894203351",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T12:23:23.578Z"
+      },
+      "createdAt": "2026-10-13T12:23:23.578Z",
+      "isPaid": true
+    },
+    "khat_13aIRQCOFya-pvho": {
+      "shareId": "khat_13aIRQCOFya-pvho",
+      "itemId": "card_test_free_1791895567976",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791895567976",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T12:46:08.349Z"
+      },
+      "createdAt": "2026-10-13T12:46:08.349Z",
+      "isPaid": true
+    },
+    "khat_OvGwML012N_Ht4Wf": {
+      "shareId": "khat_OvGwML012N_Ht4Wf",
+      "itemId": "card_test_free_1791907693402",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791907693402",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T16:08:13.516Z"
+      },
+      "createdAt": "2026-10-13T16:08:13.516Z",
+      "isPaid": true
+    },
+    "khat_uHqtgPsh-hqv6Pl9": {
+      "shareId": "khat_uHqtgPsh-hqv6Pl9",
+      "itemId": "card_test_free_1791907825546",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791907825546",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T16:10:25.618Z"
+      },
+      "createdAt": "2026-10-13T16:10:25.618Z",
+      "isPaid": true
+    },
+    "khat_uBKb5OLNskvnRik4": {
+      "shareId": "khat_uBKb5OLNskvnRik4",
+      "itemId": "card_test_free_1791907926550",
+      "itemType": "letter",
+      "cardData": {
+        "id": "card_test_free_1791907926550",
+        "cardType": "letter",
+        "recipientName": "Priya",
+        "senderName": "Rohit",
+        "message": "Happy Anniversary my love!",
+        "isApproved": true,
+        "paidAt": "2026-10-13T16:12:06.625Z"
+      },
+      "createdAt": "2026-10-13T16:12:06.625Z",
+      "isPaid": true
+    }
+  },
+  "adminAuditLog": [
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791907926550",
+      "amount": 15,
+      "at": "2026-10-13T16:12:06.621Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791907825546",
+      "amount": 15,
+      "at": "2026-10-13T16:10:25.613Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791907693402",
+      "amount": 15,
+      "at": "2026-10-13T16:08:13.512Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791895567976",
+      "amount": 15,
+      "at": "2026-10-13T12:46:08.326Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791894203351",
+      "amount": 15,
+      "at": "2026-10-13T12:23:23.557Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791893383071",
+      "amount": 15,
+      "at": "2026-10-13T12:09:43.250Z"
+    },
+    {
+      "action": "approve",
+      "itemId": "card_test_free_1791893356323",
+      "amount": 15,
+      "at": "2026-10-13T12:09:16.492Z"
+    }
+  ]
+}
